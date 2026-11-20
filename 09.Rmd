@@ -162,6 +162,13 @@ if (knitr::is_html_output()) {
   cat('<iframe width="100%" height="400" src="https://www.youtube.com/embed/3esibWcbz34?si=ScwovXn2AiKsVNdj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>')
 }
 ```
+
+<div class="bioboost-warning" role="alert">
+
+**Important:** In lines 55–68 of the video, I use an incorrect equation to calculate the LD50 values. Please use the worked example in [Section 7.1.5, “Calculating LD50”](#calculating-ld50) instead.
+
+</div>
+
 <br>
 
 For the WT strain here's how I'd do a linear regression in R:
