@@ -322,7 +322,14 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <h1><span class="header-section-number">8</span> Loops, Logic and Functions: Diving Deeper into R<a href="loops-logic-and-functions-diving-deeper-into-r.html#loops-logic-and-functions-diving-deeper-into-r" class="anchor-section" aria-label="Anchor link to header"></a></h1>
 <p>By now, you can read files, generate summary tables, visualise data, and even perform some statistical tests in R. That’s an incredible foundation to build upon. When it comes to QS, you’ve come further and faster than any first year student before you. I salute you.</p>
 <p>This week, we’re stepping outside the lab’s core content to focus on key coding fundamentals. Why? These skills are vital for <strong>bioinformatics</strong>, a field you’ll explore in depth next semester. Our focus in this chapter on <strong>FASTA</strong> files - a universal format for genomic and proteomic data - will introduce you to the power of automating complex tasks with code.</p>
+<!-- liverpool-only -->
 <p>You might find this week challenging, and that’s okay! Growth happens when we push beyond our comfort zones. Remember, support is always available - engage with the workshop channel on Microsoft Teams. If you require in-person support, please attend the drop-in session.</p>
+<!-- /liverpool-only -->
+<!-- bengaluru-only
+
+You might find this week challenging, and that’s okay! Growth happens when we push beyond our comfort zones. Remember, support is always available - see your Canvas course.
+
+/bengaluru-only -->
 <p>So, take a deep breath. You’ve got this. Let’s unlock the true potential of coding together! Here are this week’s <strong>learning objectives</strong>:</p>
 <ul>
 <li>Understand how to use <strong>for loops</strong> to repeat tasks efficiently.</li>
@@ -653,7 +660,14 @@ Writing a <code>count_motif</code> function
 <li>I’d finish my function by using use the <code>mean()</code> function on <code>motif_freq</code> vector and returning the value.</li>
 <li>Lastly, I’ll call this function in my <code>main.R</code> script and print the output.</li>
 </ul>
+<!-- liverpool-only -->
 <p>I’d really love you to have a go at this yourself. Go on! You can do it. Remember, you can ask for help in the Workshop channel on Microsoft Teams. I’m also extremely happy for you to collaborate with each other and share your solutions. So that you know that you’re correct, the answer you’re expecting for a <code>motif="AAT"</code> and using the example dataset above is <strong>5.16</strong> to 2 d.p.</p>
+<!-- /liverpool-only -->
+<!-- bengaluru-only
+
+I'd really love you to have a go at this yourself. Go on! You can do it. I'm also extremely happy for you to collaborate with each other and share your solutions. So that you know that you're correct, the answer you're expecting for a `motif="AAT"` and using the example dataset above is **5.16** to 2 d.p.
+
+/bengaluru-only -->
 <p>If you get really stuck, that’s OK. I’ve included a full <code>fasta-tools.R</code> file at the end of this chapter that includes a <code>calculate_mean_motif_freq</code> function that you can use. Also, here is a 10 min video on how to answer the first quiz question:</p>
 <iframe width="100%" height="400" src="https://www.youtube.com/embed/4RPhaisBE7Q?si=od7jT-8xUETvB13O" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
 </iframe>
@@ -680,7 +694,7 @@ The Challenge
 <ul>
 <li>Googling.</li>
 <li>ChatGPTing.</li>
-<li>Asking for help in the Workshop channel in Teams (it will always be given!).</li>
+<li>Asking for help in the Workshop channel in Teams (it will always be given!). <!-- liverpool-line --></li>
 <li>Asking for help from your peers.</li>
 </ul>
 <blockquote>
@@ -824,6 +838,7 @@ Why This Challenge Matters
 <span id="cb102-97"><a href="loops-logic-and-functions-diving-deeper-into-r.html#cb102-97" tabindex="-1"></a>  <span class="co"># Return the most common triplet(s) as a vector</span></span>
 <span id="cb102-98"><a href="loops-logic-and-functions-diving-deeper-into-r.html#cb102-98" tabindex="-1"></a>  <span class="fu">return</span>(most_common)</span>
 <span id="cb102-99"><a href="loops-logic-and-functions-diving-deeper-into-r.html#cb102-99" tabindex="-1"></a>}</span></code></pre></div>
+<!-- liverpool-only -->
 </div>
 <div id="knowledge-check-8" class="section level2 hasAnchor" number="8.7">
 <h2><span class="header-section-number">8.7</span> Knowledge Check<a href="loops-logic-and-functions-diving-deeper-into-r.html#knowledge-check-8" class="anchor-section" aria-label="Anchor link to header"></a></h2>
@@ -834,12 +849,27 @@ Why This Challenge Matters
 <p>BioBoost awards mastery when you submit a correct answer. Your overall BioBoost score is calculated by multiplying your mastery percentage by your completion percentage. This means that you need both accurate answers and full participation for your score to reflect your progress.</p>
 <p>To make sure that a correct answer also counts towards your completion and coverage, stay on the BioBoost question page until you have submitted it. Switching tabs, windows or apps, hiding the page, or closing it before submitting may still earn mastery for a correct answer, but it will not increase your completion or coverage.</p>
 <p>Together, the Knowledge Checks are worth <strong>30%</strong> of the <strong>60% QS Portfolio</strong> assignment.</p>
+<!-- /liverpool-only -->
 </div>
 <div id="data-tasks-8" class="section level2 hasAnchor" number="8.8">
 <h2><span class="header-section-number">8.8</span> Data Tasks<a href="loops-logic-and-functions-diving-deeper-into-r.html#data-tasks-8" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<!-- liverpool-only -->
 <p>Have a go at this week’s related Data Task quiz. The table on the <a href="https://canvas.liverpool.ac.uk/courses/93651/pages/quantitative-skills-202627" target="_blank">Quantitative Skills 2026/27 Canvas page</a> contains direct links to the correct quiz.</p>
+<!-- /liverpool-only -->
+<!-- bengaluru-only
+
+Have a go at this week's related Data Task quiz. See your Canvas course for the quiz links.
+
+/bengaluru-only -->
 <p>You can attempt each quiz as many times as you like; the highest score achieved will be recorded. The dataset changes on every attempt, and you can review feedback after each attempt.</p>
+<!-- liverpool-only -->
 <p>All Data Task quizzes must be completed by <strong>11 January 2027</strong>. Together, they are worth <strong>40%</strong> of the <strong>60% QS Portfolio</strong> assignment.</p>
+<!-- /liverpool-only -->
+<!-- bengaluru-only
+
+See Canvas for deadlines.
+
+/bengaluru-only -->
 
 </div>
 </div>

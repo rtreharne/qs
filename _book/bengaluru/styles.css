@@ -1,0 +1,52 @@
+.ignore h1 {
+  display: none;
+}
+
+.numberLines {
+  padding-left: 40px !important;
+}
+
+/* Grey column for line numbers */
+pre.numberLines {
+  counter-reset: linenum;
+  padding-left: 5em; /* Adjust the padding-left for the line number space */
+  position: relative;
+}
+
+pre.numberLines code {
+  display: block;
+  white-space: pre-wrap;
+}
+
+pre.numberLines code:before {
+  content: counter(linenum);
+  counter-increment: linenum;
+  width: 3em; /* Increased width for multi-digit line numbers */
+  position: absolute;
+  left: -3.5em; /* Adjust left to accommodate the new width */
+  text-align: right;
+  padding-right: 0.5em;
+  background-color: red; /* Grey background */
+  color: red; /* Line number color */
+  border-right: 1px solid red;
+  padding-left: 0.5em;
+}
+
+pre {
+    overflow-x: auto;
+    white-space: pre;  /* Keeps formatting */
+}
+
+.warning-box {
+  margin: 1.5em 0;
+  padding: 1em 1.25em;
+  color: #721c24;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-left: 5px solid #c82333;
+  border-radius: 4px;
+}
+
+.warning-box p:last-child {
+  margin-bottom: 0;
+}
