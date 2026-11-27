@@ -77,7 +77,6 @@ histogram
 grouped-boxplot
 scatterplot
 just-for-fun
-knowledge-check-5
 data-tasks-5
 statistics-in-r-part-i
 one-way-anova-in-r
@@ -91,6 +90,8 @@ importing-and-cleaning-the-data
 visualising-the-data
 conducting-a-two-way-anova
 post-hoc-tests-2
+knowledge-check-6
+data-tasks-6
 statistics-in-r-part-ii
 linear-regression-in-r
 reading-the-data-and-calculating-a-survival-column
@@ -101,6 +102,8 @@ calculating-ld50
 multiple-linear-regression-mlr-in-r.
 performing-an-mlr-in-r
 predicting-values-for-viable-counts
+knowledge-check-7
+data-tasks-7
 loops-logic-and-functions-diving-deeper-into-r
 what-is-fasta
 extracting-sequences-from-a-fasta-file
@@ -108,6 +111,8 @@ writing-functional-code
 counting-motifs
 thefunbit
 fasta-tools
+knowledge-check-8
+data-tasks-8
 image-analysis-in-r
 the-doomscroller-virus-pandemic-scenario
 performing-a-manual-count
@@ -116,4 +121,7 @@ automating-the-count
 looping-over-all-files-in-a-.zip
 scenario-extension
 hemo-tools
+knowledge-check-9
+data-tasks-9
 boss-fight
+data-tasks-10
