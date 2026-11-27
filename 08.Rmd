@@ -416,6 +416,8 @@ Woah! That's a lot of information. Let me try to summarise what's going on here:
 - **Positive or Negative Differences**: The diff column tells you if one level has higher or lower activity relative to another.
 - **Interactions**: Significant differences in the `interaction effects`pH:Temperature` table suggest that the combined effect of pH and temperature is crucial for understanding enzyme activity.
 
+<!-- liverpool-only -->
+
 ## Knowledge Check {#knowledge-check-6}
 
 Complete this week's [BioBoost Knowledge Check](https://canvas.liverpool.ac.uk/courses/93651/assignments/355713){target="_blank"}. You have until **11 January 2027** to complete each Knowledge Check, but we highly recommend engaging with them in the week that the topic is taught.
@@ -430,10 +432,32 @@ To make sure that a correct answer also counts towards your completion and cover
 
 Together, the Knowledge Checks are worth **30%** of the **60% QS Portfolio** assignment.
 
+<!-- /liverpool-only -->
+
 ## Data Tasks {#data-tasks-6}
+
+<!-- liverpool-only -->
 
 Have a go at this week's related Data Task quiz. The table on the [Quantitative Skills 2026/27 Canvas page](https://canvas.liverpool.ac.uk/courses/93651/pages/quantitative-skills-202627){target="_blank"} contains direct links to the correct quiz.
 
+<!-- /liverpool-only -->
+
+<!-- bengaluru-only
+
+Have a go at this week's related Data Task quiz. See your Canvas course for the quiz links.
+
+/bengaluru-only -->
+
 You can attempt each quiz as many times as you like; the highest score achieved will be recorded. The dataset changes on every attempt, and you can review feedback after each attempt.
 
+<!-- liverpool-only -->
+
 All Data Task quizzes must be completed by **11 January 2027**. Together, they are worth **40%** of the **60% QS Portfolio** assignment.
+
+<!-- /liverpool-only -->
+
+<!-- bengaluru-only
+
+See Canvas for deadlines.
+
+/bengaluru-only -->

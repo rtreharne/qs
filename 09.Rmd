@@ -280,7 +280,19 @@ In conclusion, the multi-linear regression model provides a strong fit to the da
 
 You can now proceed to make a prediction for VC values by inputting any combination of Temperature and Moisture co-ordinates from the measured range of data. It would be a bad idea to try and predict VC for any temperatures/moisture from outside the range because you really don't know if the behavior outside of this range will remain linear.
 
+<!-- liverpool-only -->
+
 You can use your model object `lm_compost` to predict VC using few lines of R code. I am going to be a bit mean here and let you figure out the best way to do this yourselves (there will be more than one way to do it!). I don't care how you go about this - Google, ChatGPT etc - do whatever it takes. **If you've cracked it then I encourage you to share your solutions in the Workshop channel in Microsoft Teams**.
+
+<!-- /liverpool-only -->
+
+<!-- bengaluru-only
+
+You can use your model object `lm_compost` to predict VC using few lines of R code. I am going to be a bit mean here and let you figure out the best way to do this yourselves (there will be more than one way to do it!). I don't care how you go about this - Google, ChatGPT etc - do whatever it takes.
+
+/bengaluru-only -->
+
+<!-- liverpool-only -->
 
 ## Knowledge Check {#knowledge-check-7}
 
@@ -296,10 +308,32 @@ To make sure that a correct answer also counts towards your completion and cover
 
 Together, the Knowledge Checks are worth **30%** of the **60% QS Portfolio** assignment.
 
+<!-- /liverpool-only -->
+
 ## Data Tasks {#data-tasks-7}
+
+<!-- liverpool-only -->
 
 Have a go at this week's related Data Task quiz. The table on the [Quantitative Skills 2026/27 Canvas page](https://canvas.liverpool.ac.uk/courses/93651/pages/quantitative-skills-202627){target="_blank"} contains direct links to the correct quiz.
 
+<!-- /liverpool-only -->
+
+<!-- bengaluru-only
+
+Have a go at this week's related Data Task quiz. See your Canvas course for the quiz links.
+
+/bengaluru-only -->
+
 You can attempt each quiz as many times as you like; the highest score achieved will be recorded. The dataset changes on every attempt, and you can review feedback after each attempt.
 
+<!-- liverpool-only -->
+
 All Data Task quizzes must be completed by **11 January 2027**. Together, they are worth **40%** of the **60% QS Portfolio** assignment.
+
+<!-- /liverpool-only -->
+
+<!-- bengaluru-only
+
+See Canvas for deadlines.
+
+/bengaluru-only -->

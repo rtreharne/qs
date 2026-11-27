@@ -4,6 +4,12 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$ROOT_DIR"
 
+# --no-commit builds locally without committing anything.
+COMMIT=true
+if [ "${1:-}" = "--no-commit" ]; then
+  COMMIT=false
+fi
+
 RSCRIPT_BIN="Rscript"
 
 if ! command -v "$RSCRIPT_BIN" >/dev/null 2>&1; then
@@ -105,9 +111,24 @@ if [ ! -d "_book" ]; then
   exit 1
 fi
 
+echo "Rendering Bengaluru edition to _book/bengaluru..."
+BENGALURU_SRC="$(mktemp -d)"
+trap 'rm -rf "$BENGALURU_SRC"' EXIT
+python3 script/make_bengaluru.py "$BENGALURU_SRC"
+(
+  cd "$BENGALURU_SRC"
+  "$RSCRIPT_BIN" --vanilla -e "bookdown::render_book('index.Rmd', output_dir = '_book')"
+)
+cp -R "$BENGALURU_SRC/_book" _book/bengaluru
+
 echo "Refreshing docs from _book..."
 rm -rf docs
 cp -R _book docs
+
+if [ "$COMMIT" = false ]; then
+  echo "Build complete: nothing committed (--no-commit)."
+  exit 0
+fi
 
 echo "Staging generated site in docs..."
 git add -A -- docs

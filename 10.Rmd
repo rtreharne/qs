@@ -4,7 +4,17 @@ By now, you can read files, generate summary tables, visualise data, and even pe
 
 This week, we’re stepping outside the lab’s core content to focus on key coding fundamentals. Why? These skills are vital for **bioinformatics**, a field you’ll explore in depth next semester. Our focus in this chapter on **FASTA** files - a universal format for genomic and proteomic data - will introduce you to the power of automating complex tasks with code.
 
+<!-- liverpool-only -->
+
 You might find this week challenging, and that’s okay! Growth happens when we push beyond our comfort zones. Remember, support is always available - engage with the workshop channel on Microsoft Teams. If you require in-person support, please attend the drop-in session.
+
+<!-- /liverpool-only -->
+
+<!-- bengaluru-only
+
+You might find this week challenging, and that’s okay! Growth happens when we push beyond our comfort zones. Remember, support is always available - see your Canvas course.
+
+/bengaluru-only -->
 
 So, take a deep breath. You’ve got this. Let’s unlock the true potential of coding together! Here are this week's **learning objectives**:
 
@@ -381,7 +391,17 @@ Hmmm, how might you go about this? Here's what I'd do:
 - Lastly, I'll call this function in my `main.R` script and print the output.
   
   
+<!-- liverpool-only -->
+
 I'd really love you to have a go at this yourself. Go on! You can do it. Remember, you can ask for help in the Workshop channel on Microsoft Teams. I'm also extremely happy for you to collaborate with each other and share your solutions. So that you know that you're correct, the answer you're expecting for a `motif="AAT"` and using the example dataset above is **5.16** to 2 d.p.
+
+<!-- /liverpool-only -->
+
+<!-- bengaluru-only
+
+I'd really love you to have a go at this yourself. Go on! You can do it. I'm also extremely happy for you to collaborate with each other and share your solutions. So that you know that you're correct, the answer you're expecting for a `motif="AAT"` and using the example dataset above is **5.16** to 2 d.p.
+
+/bengaluru-only -->
 
 If you get really stuck, that's OK. I've included a full `fasta-tools.R` file at the end of this chapter that includes a `calculate_mean_motif_freq` function that you can use. Also, here is a 10 min video on how to answer the first quiz question:
 
@@ -412,7 +432,7 @@ Sounds fun right? Below is an example of a `main.R` script that implements the a
 
 - Googling.
 - ChatGPTing.
-- Asking for help in the Workshop channel in Teams (it will always be given!).
+- Asking for help in the Workshop channel in Teams (it will always be given!). <!-- liverpool-line -->
 - Asking for help from your peers.
 
 >What is a Reverse Complement?
@@ -566,6 +586,8 @@ find_most_common_triplet <- function(sequence) {
 }
 ```
 
+<!-- liverpool-only -->
+
 ## Knowledge Check {#knowledge-check-8}
 
 Complete this week's [BioBoost Knowledge Check](https://canvas.liverpool.ac.uk/courses/93651/assignments/355713){target="_blank"}. You have until **11 January 2027** to complete each Knowledge Check, but we highly recommend engaging with them in the week that the topic is taught.
@@ -580,10 +602,32 @@ To make sure that a correct answer also counts towards your completion and cover
 
 Together, the Knowledge Checks are worth **30%** of the **60% QS Portfolio** assignment.
 
+<!-- /liverpool-only -->
+
 ## Data Tasks {#data-tasks-8}
+
+<!-- liverpool-only -->
 
 Have a go at this week's related Data Task quiz. The table on the [Quantitative Skills 2026/27 Canvas page](https://canvas.liverpool.ac.uk/courses/93651/pages/quantitative-skills-202627){target="_blank"} contains direct links to the correct quiz.
 
+<!-- /liverpool-only -->
+
+<!-- bengaluru-only
+
+Have a go at this week's related Data Task quiz. See your Canvas course for the quiz links.
+
+/bengaluru-only -->
+
 You can attempt each quiz as many times as you like; the highest score achieved will be recorded. The dataset changes on every attempt, and you can review feedback after each attempt.
 
+<!-- liverpool-only -->
+
 All Data Task quizzes must be completed by **11 January 2027**. Together, they are worth **40%** of the **60% QS Portfolio** assignment.
+
+<!-- /liverpool-only -->
+
+<!-- bengaluru-only
+
+See Canvas for deadlines.
+
+/bengaluru-only -->
