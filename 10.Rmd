@@ -4,7 +4,7 @@ By now, you can read files, generate summary tables, visualise data, and even pe
 
 This week, we’re stepping outside the lab’s core content to focus on key coding fundamentals. Why? These skills are vital for **bioinformatics**, a field you’ll explore in depth next semester. Our focus in this chapter on **FASTA** files - a universal format for genomic and proteomic data - will introduce you to the power of automating complex tasks with code.
 
-You might find this week challenging, and that’s okay! Growth happens when we push beyond our comfort zones. Remember, support is always available - engage with the workshop channel on Microsoft Teams. If you feel you want in-person support then the demo team and I will be in the Rendall Building PC Teaching Centre between 9 and 11am on Thursday. Drop-in whenever.
+You might find this week challenging, and that’s okay! Growth happens when we push beyond our comfort zones. Remember, support is always available - engage with the workshop channel on Microsoft Teams. If you require in-person support, please attend the drop-in session.
 
 So, take a deep breath. You’ve got this. Let’s unlock the true potential of coding together! Here are this week's **learning objectives**:
 
@@ -19,6 +19,8 @@ Fair enough. I understand that many of you will want to get stuck in immediately
 
 1. Start a new R project for this week.
 2. Download the <a href="https://raw.githubusercontent.com/rtreharne/qs/refs/heads/main/data/10/genomic_data_100.fasta">genomic_data_100.fasta</a> example sequence file and move it to your project directory.
+
+    **⚠️ Warning:** make sure the file is saved as `genomic_data_100.fasta`, **not** `genomic_data_100.fasta.txt`. If the link opens as text in your browser, right-click it, choose **Save link as…** and check the file name before saving.
 3. Watch video <a href="https://youtu.be/4RPhaisBE7Q" target="_blank">8.4 Counting Motifs</a> to learn how to complete question 1 on this week's quizzes.
 4. Watch video <a href="https://youtu.be/wfT22axIDYY" target="_blank">8.5 The Challenge</a> to learn how to complete question 2.
 
@@ -33,7 +35,9 @@ FASTA files are compact, easy to parse, and compatible with a wide range of bioi
 
 ## Extracting Sequences from a FASTA File
 
-If you haven't done so already, **start a new R project** and **create a new R script** called **"fasta-tools.R"**. Download the <a href="">genomic_data_100.fasta</a> example file and move it to your project directory.  
+If you haven't done so already, **start a new R project** and **create a new R script** called **"fasta-tools.R"**. Download the <a href="https://raw.githubusercontent.com/rtreharne/qs/refs/heads/main/data/10/genomic_data_100.fasta">genomic_data_100.fasta</a> example file and move it to your project directory.  
+
+**⚠️ Warning:** make sure the file is saved as `genomic_data_100.fasta`, **not** `genomic_data_100.fasta.txt`. If the link opens as text in your browser, right-click it, choose **Save link as…** and check the file name before saving.
 
 **Copy and paste the code block below into your script** and **run each line** in turn.
 
@@ -561,3 +565,25 @@ find_most_common_triplet <- function(sequence) {
   return(most_common)
 }
 ```
+
+## Knowledge Check {#knowledge-check-8}
+
+Complete this week's [BioBoost Knowledge Check](https://canvas.liverpool.ac.uk/courses/93651/assignments/355713){target="_blank"}. You have until **11 January 2027** to complete each Knowledge Check, but we highly recommend engaging with them in the week that the topic is taught.
+
+::: {.bioboost-warning}
+**Warning:** You can't all use BioBoost at the same time sadly. BioBoost generates and records personalised questions in real time, so a large number of simultaneous sessions can exceed the service's capacity and make it slow or temporarily unavailable. If it is busy, please return and complete the Knowledge Check later. This delay can actually help your learning: recalling the material after a gap is a form of retrieval practice, which strengthens memory and helps you retain your knowledge for longer.
+:::
+
+BioBoost awards mastery when you submit a correct answer. Your overall BioBoost score is calculated by multiplying your mastery percentage by your completion percentage. This means that you need both accurate answers and full participation for your score to reflect your progress.
+
+To make sure that a correct answer also counts towards your completion and coverage, stay on the BioBoost question page until you have submitted it. Switching tabs, windows or apps, hiding the page, or closing it before submitting may still earn mastery for a correct answer, but it will not increase your completion or coverage.
+
+Together, the Knowledge Checks are worth **30%** of the **60% QS Portfolio** assignment.
+
+## Data Tasks {#data-tasks-8}
+
+Have a go at this week's related Data Task quiz. The table on the [Quantitative Skills 2026/27 Canvas page](https://canvas.liverpool.ac.uk/courses/93651/pages/quantitative-skills-202627){target="_blank"} contains direct links to the correct quiz.
+
+You can attempt each quiz as many times as you like; the highest score achieved will be recorded. The dataset changes on every attempt, and you can review feedback after each attempt.
+
+All Data Task quizzes must be completed by **11 January 2027**. Together, they are worth **40%** of the **60% QS Portfolio** assignment.

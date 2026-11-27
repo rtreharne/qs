@@ -32,10 +32,18 @@ And here’s your final **learning objective**:
 
 - Learn that it's OK to **forget everything** when it comes to code.
 
-Coding isn’t about memorising everything, it’s about knowing where to look and how to apply what you find. I’ve been coding for over a decade, and I still Google solutions regularly. The important thing is that you are now equipped with the tools and confidence to dive back into R next September, ready to tackle advanced quantitative skills with a solid foundation.
+Coding isn’t about memorising everything, it’s about knowing where to look and how to apply what you find. I’ve been coding for over a decade, and I still Google solutions regularly. The important thing is that you are now equipped with the tools and confidence to dive back into R next year, ready to tackle advanced quantitative skills with a solid foundation.
 
-As always, the demonstrator team will provide direct support in the Workshop channel on Microsoft Teams for this final challenge. For those attending in person, I’ll be bringing a limited stock of mince pies to the Thursday 9–11 AM workshop session in the Randall Building. You’re all warmly invited to join us.
+As always, the demonstrator team will provide direct support in the Workshop channel on Microsoft Teams for this final challenge. For those attending in person, I’ll be bringing a limited stock of mince pies to the drop-in session. You’re all warmly invited to join us.
+
+## Data Tasks {#data-tasks-10}
+
+Have a go at this week's related Data Task quiz. The table on the [Quantitative Skills Canvas page](https://canvas.liverpool.ac.uk/courses/93651/pages/quantitative-skills-202627){target="_blank"} contains direct links to the correct quiz.
+
+You can attempt each quiz as many times as you like; the highest score achieved will be recorded. The dataset changes on every attempt, and you can review feedback after each attempt.
+
+All Data Task quizzes must be completed by the deadline shown on Canvas. Together, they are worth **40%** of the **60% QS Portfolio** assignment.
 
 **Merry Christmas and a Happy New Year!**
 
-Rob Treharne. 11/12/2024
+Rob Treharne
